@@ -446,5 +446,5 @@ completed test results are claimed in this initial README.
 ------------------------------------------------------------------------
 
 **Project:** PhantomPower AI\
-**Tagline:** Stop Wasting Electricity You Can't See!\
+**Tagline:** Stop Wasting Electricity You Can't See!
 
